@@ -1,8 +1,7 @@
-﻿/* Курсов проект: Twitch - процедура, функция и тригер. */
+
 USE Twitch_Kursova;
 GO
 
-/* Процедура за добавяне на ново излъчване. */
 CREATE OR ALTER PROCEDURE dbo.sp_ДобавиИзлъчване
     @КаналID INT,
     @КатегорияID INT,
